@@ -1,0 +1,19 @@
+Agenda:
+
+*Express.js is web frame its a framework of node.js:
+
+1: Why Should we use Express ?
+2: Why Nodemone ?
+3: Installing express
+4: Request Parameter and queries
+5: Static Files 
+
+6: npm i --global nodemon uske badd package install krna hai
+7: npm init -y
+8: Agar nodemon main.js karenge to server restart milega usse pehle hame 
+then install express.js , npm i express
+
+
+
+
+this is public file
